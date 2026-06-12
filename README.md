@@ -14,7 +14,7 @@ rounds complete — subscribers get the update automatically.
 4. Your calendar URL is:
    `https://<your-username>.github.io/worldcup-2026-calendar/FIFA_World_Cup_2026.ics`
    (Open it in a browser to confirm it downloads before subscribing.)
-   'https://tinyurl.com/WorldCup-2026-Cal'
+ 
 
 ## Subscribe (don't import)
 
