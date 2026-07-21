@@ -11,17 +11,18 @@ X-WR-CALDESC:All 104 matches of the 2026 FIFA World Cup (USA/Mexico/Canad
  ceholders update on re-import (stable UIDs).
 BEGIN:VEVENT
 UID:wc2026-ga-mexico-southafrica@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260611T190000Z
 DTEND:20260611T211500Z
 SUMMARY:Group A: 🇲🇽 Mexico vs 🇿🇦 South Africa
 LOCATION:Estadio Azteca\, Mexico City\, Mexico
-DESCRIPTION:Stage: Group Stage - Group A\nKickoff: Thursday, June 11, 202
- 6 at 12:00 PM PT\nVenue: Estadio Azteca, Mexico City, Mexico\nWatch (Eng
- lish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanis
- h): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpani
- sh radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group A\nResult: 🇲🇽 Mexico 2-0 
+ 🇿🇦 South Africa\nKickoff: Thursday, June 11, 2026 at 12:00 PM PT\n
+ Venue: Estadio Azteca, Mexico City, Mexico\nWatch (English): FOX or FS1 
+ - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Un
+ iverso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol d
+ e Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -33,17 +34,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-ga-southkorea-czechia@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260612T020000Z
 DTEND:20260612T041500Z
 SUMMARY:Group A: 🇰🇷 South Korea vs 🇨🇿 Czechia
 LOCATION:Estadio Akron\, Zapopan (Guadalajara)\, Mexico
-DESCRIPTION:Stage: Group Stage - Group A\nKickoff: Thursday, June 11, 202
- 6 at 7:00 PM PT\nVenue: Estadio Akron, Zapopan (Guadalajara), Mexico\nWa
- tch (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch
-  (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 8
- 3\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group A\nResult: 🇰🇷 South Korea 2-
+ 1 🇨🇿 Czechia\nKickoff: Thursday, June 11, 2026 at 7:00 PM PT\nVenu
+ e: Estadio Akron, Zapopan (Guadalajara), Mexico\nWatch (English): FOX or
+  FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo
+  / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Fut
+ bol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -55,17 +57,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gb-canada-bosniaandherzegovina@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260612T190000Z
 DTEND:20260612T211500Z
 SUMMARY:Group B: 🇨🇦 Canada vs 🇧🇦 Bosnia and Herzegovina
 LOCATION:BMO Field\, Toronto\, Canada
-DESCRIPTION:Stage: Group Stage - Group B\nKickoff: Friday, June 12, 2026 
- at 12:00 PM PT\nVenue: BMO Field, Toronto, Canada\nWatch (English): FOX 
- or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemun
- do / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: F
- utbol de Primera
+DESCRIPTION:Stage: Group Stage - Group B\nResult: 🇨🇦 Canada 1-1 
+ 🇧🇦 Bosnia and Herzegovina\nKickoff: Friday, June 12, 2026 at 12:00
+  PM PT\nVenue: BMO Field, Toronto, Canada\nWatch (English): FOX or FS1 -
+  streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Uni
+ verso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de
+  Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -77,17 +80,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gd-usa-paraguay@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260613T010000Z
 DTEND:20260613T031500Z
 SUMMARY:Group D: 🇺🇸 USA vs 🇵🇾 Paraguay
 LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
-DESCRIPTION:Stage: Group Stage - Group D\nKickoff: Friday, June 12, 2026 
- at 6:00 PM PT\nVenue: SoFi Stadium, Inglewood, CA, USA\nWatch (English):
-  FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Te
- lemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish rad
- io: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group D\nResult: 🇺🇸 USA 4-1 🇵
+ 🇾 Paraguay\nKickoff: Friday, June 12, 2026 at 6:00 PM PT\nVenue: SoFi
+  Stadium, Inglewood, CA, USA\nWatch (English): FOX or FS1 - streaming on
+  FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - strea
+ ming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -99,17 +102,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gb-qatar-switzerland@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260613T190000Z
 DTEND:20260613T211500Z
 SUMMARY:Group B: 🇶🇦 Qatar vs 🇨🇭 Switzerland
 LOCATION:Levi's Stadium\, Santa Clara\, CA\, USA
-DESCRIPTION:Stage: Group Stage - Group B\nKickoff: Saturday, June 13, 202
- 6 at 12:00 PM PT\nVenue: Levi's Stadium, Santa Clara, CA, USA\nWatch (En
- glish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spani
- sh): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpan
- ish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group B\nResult: 🇶🇦 Qatar 1-1 🇨
+ 🇭 Switzerland\nKickoff: Saturday, June 13, 2026 at 12:00 PM PT\nVenue
+ : Levi's Stadium, Santa Clara, CA, USA\nWatch (English): FOX or FS1 - st
+ reaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Univer
+ so - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Pr
+ imera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -121,17 +125,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gc-brazil-morocco@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260613T220000Z
 DTEND:20260614T001500Z
 SUMMARY:Group C: 🇧🇷 Brazil vs 🇲🇦 Morocco
 LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
-DESCRIPTION:Stage: Group Stage - Group C\nKickoff: Saturday, June 13, 202
- 6 at 3:00 PM PT\nVenue: MetLife Stadium, East Rutherford, NJ, USA\nWatch
-  (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (S
- panish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\n
- Spanish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group C\nResult: 🇧🇷 Brazil 1-1 
+ 🇲🇦 Morocco\nKickoff: Saturday, June 13, 2026 at 3:00 PM PT\nVenue:
+  MetLife Stadium, East Rutherford, NJ, USA\nWatch (English): FOX or FS1 
+ - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Un
+ iverso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol d
+ e Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -143,18 +148,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gc-haiti-scotland@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260614T010000Z
 DTEND:20260614T031500Z
 SUMMARY:Group C: 🇭🇹 Haiti vs 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland
 LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
-DESCRIPTION:Stage: Group Stage - Group C\nKickoff: Saturday, June 13, 202
- 6 at 6:00 PM PT\nVenue: Gillette Stadium, Foxborough, MA, USA\nWatch (En
- glish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spani
- sh): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch
- . 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio:
-  Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group C\nResult: 🇭🇹 Haiti 0-1 🏴
+ 󠁧󠁢󠁳󠁣󠁴󠁿 Scotland\nKickoff: Saturday, June 13, 2026 at 6
+ :00 PM PT\nVenue: Gillette Stadium, Foxborough, MA, USA\nWatch (English)
+ : FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): T
+ elemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 
+ - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbo
+ l de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -166,18 +172,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gd-australia-turkiye@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260614T010000Z
 DTEND:20260614T031500Z
 SUMMARY:Group D: 🇦🇺 Australia vs 🇹🇷 Turkiye
 LOCATION:BC Place\, Vancouver\, Canada
-DESCRIPTION:Stage: Group Stage - Group D\nKickoff: Saturday, June 13, 202
- 6 at 6:00 PM PT\nVenue: BC Place, Vancouver, Canada\nWatch (English): FO
- X or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telem
- undo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - si
- multaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de
-  Primera
+DESCRIPTION:Stage: Group Stage - Group D\nResult: 🇦🇺 Australia 2-0 
+ 🇹🇷 Turkiye\nKickoff: Saturday, June 13, 2026 at 6:00 PM PT\nVenue:
+  BC Place, Vancouver, Canada\nWatch (English): FOX or FS1 - streaming on
+  FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - strea
+ ming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous kickoff\, ch
+ eck SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -189,17 +195,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-ge-germany-curacao@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260614T170000Z
 DTEND:20260614T191500Z
 SUMMARY:Group E: 🇩🇪 Germany vs 🇨🇼 Curacao
 LOCATION:NRG Stadium\, Houston\, TX\, USA
-DESCRIPTION:Stage: Group Stage - Group E\nKickoff: Sunday, June 14, 2026 
- at 10:00 AM PT\nVenue: NRG Stadium, Houston, TX, USA\nWatch (English): F
- OX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Tele
- mundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio
- : Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group E\nResult: 🇩🇪 Germany 7-1 
+ 🇨🇼 Curacao\nKickoff: Sunday, June 14, 2026 at 10:00 AM PT\nVenue: 
+ NRG Stadium, Houston, TX, USA\nWatch (English): FOX or FS1 - streaming o
+ n FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - stre
+ aming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -211,17 +217,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gf-netherlands-japan@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260614T200000Z
 DTEND:20260614T221500Z
 SUMMARY:Group F: 🇳🇱 Netherlands vs 🇯🇵 Japan
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
-DESCRIPTION:Stage: Group Stage - Group F\nKickoff: Sunday, June 14, 2026 
- at 1:00 PM PT\nVenue: AT&T Stadium, Arlington, TX, USA\nWatch (English):
-  FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Te
- lemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish rad
- io: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group F\nResult: 🇳🇱 Netherlands 2-
+ 2 🇯🇵 Japan\nKickoff: Sunday, June 14, 2026 at 1:00 PM PT\nVenue: A
+ T&T Stadium, Arlington, TX, USA\nWatch (English): FOX or FS1 - streaming
+  on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - st
+ reaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -233,17 +239,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-ge-ivorycoast-ecuador@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260614T230000Z
 DTEND:20260615T011500Z
 SUMMARY:Group E: 🇨🇮 Ivory Coast vs 🇪🇨 Ecuador
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA\, USA
-DESCRIPTION:Stage: Group Stage - Group E\nKickoff: Sunday, June 14, 2026 
- at 4:00 PM PT\nVenue: Lincoln Financial Field, Philadelphia, PA, USA\nWa
- tch (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch
-  (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 8
- 3\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group E\nResult: 🇨🇮 Ivory Coast 1-
+ 0 🇪🇨 Ecuador\nKickoff: Sunday, June 14, 2026 at 4:00 PM PT\nVenue:
+  Lincoln Financial Field, Philadelphia, PA, USA\nWatch (English): FOX or
+  FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo
+  / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Fut
+ bol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -255,17 +262,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gf-sweden-tunisia@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260615T020000Z
 DTEND:20260615T041500Z
 SUMMARY:Group F: 🇸🇪 Sweden vs 🇹🇳 Tunisia
 LOCATION:Estadio BBVA\, Guadalupe (Monterrey)\, Mexico
-DESCRIPTION:Stage: Group Stage - Group F\nKickoff: Sunday, June 14, 2026 
- at 7:00 PM PT\nVenue: Estadio BBVA, Guadalupe (Monterrey), Mexico\nWatch
-  (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (S
- panish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\n
- Spanish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group F\nResult: 🇸🇪 Sweden 5-1 
+ 🇹🇳 Tunisia\nKickoff: Sunday, June 14, 2026 at 7:00 PM PT\nVenue: E
+ stadio BBVA, Guadalupe (Monterrey), Mexico\nWatch (English): FOX or FS1 
+ - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Un
+ iverso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol d
+ e Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -277,17 +285,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gh-spain-capeverde@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260615T160000Z
 DTEND:20260615T181500Z
 SUMMARY:Group H: 🇪🇸 Spain vs 🇨🇻 Cape Verde
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-DESCRIPTION:Stage: Group Stage - Group H\nKickoff: Monday, June 15, 2026 
- at 9:00 AM PT\nVenue: Mercedes-Benz Stadium, Atlanta, GA, USA\nWatch (En
- glish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spani
- sh): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpan
- ish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group H\nResult: 🇪🇸 Spain 0-0 🇨
+ 🇻 Cape Verde\nKickoff: Monday, June 15, 2026 at 9:00 AM PT\nVenue: Me
+ rcedes-Benz Stadium, Atlanta, GA, USA\nWatch (English): FOX or FS1 - str
+ eaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Univers
+ o - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Pri
+ mera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -299,17 +308,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gg-belgium-egypt@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260615T190000Z
 DTEND:20260615T211500Z
 SUMMARY:Group G: 🇧🇪 Belgium vs 🇪🇬 Egypt
 LOCATION:BC Place\, Vancouver\, Canada
-DESCRIPTION:Stage: Group Stage - Group G\nKickoff: Monday, June 15, 2026 
- at 12:00 PM PT\nVenue: BC Place, Vancouver, Canada\nWatch (English): FOX
-  or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemu
- ndo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: 
- Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group G\nResult: 🇧🇪 Belgium 1-1 
+ 🇪🇬 Egypt\nKickoff: Monday, June 15, 2026 at 12:00 PM PT\nVenue: BC
+  Place, Vancouver, Canada\nWatch (English): FOX or FS1 - streaming on FO
+ X One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streamin
+ g on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -321,17 +330,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gh-saudiarabia-uruguay@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260615T220000Z
 DTEND:20260616T001500Z
 SUMMARY:Group H: 🇸🇦 Saudi Arabia vs 🇺🇾 Uruguay
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
-DESCRIPTION:Stage: Group Stage - Group H\nKickoff: Monday, June 15, 2026 
- at 3:00 PM PT\nVenue: Hard Rock Stadium, Miami Gardens, FL, USA\nWatch (
- English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spa
- nish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSp
- anish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group H\nResult: 🇸🇦 Saudi Arabia 1
+ -1 🇺🇾 Uruguay\nKickoff: Monday, June 15, 2026 at 3:00 PM PT\nVenue
+ : Hard Rock Stadium, Miami Gardens, FL, USA\nWatch (English): FOX or FS1
+  - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / U
+ niverso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol 
+ de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -343,17 +353,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gg-iran-newzealand@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260616T010000Z
 DTEND:20260616T031500Z
 SUMMARY:Group G: 🇮🇷 Iran vs 🇳🇿 New Zealand
 LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
-DESCRIPTION:Stage: Group Stage - Group G\nKickoff: Monday, June 15, 2026 
- at 6:00 PM PT\nVenue: SoFi Stadium, Inglewood, CA, USA\nWatch (English):
-  FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Te
- lemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish rad
- io: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group G\nResult: 🇮🇷 Iran 2-2 🇳
+ 🇿 New Zealand\nKickoff: Monday, June 15, 2026 at 6:00 PM PT\nVenue: S
+ oFi Stadium, Inglewood, CA, USA\nWatch (English): FOX or FS1 - streaming
+  on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - st
+ reaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -365,17 +375,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gi-france-senegal@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260616T190000Z
 DTEND:20260616T211500Z
 SUMMARY:Group I: 🇫🇷 France vs 🇸🇳 Senegal
 LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
-DESCRIPTION:Stage: Group Stage - Group I\nKickoff: Tuesday, June 16, 2026
-  at 12:00 PM PT\nVenue: MetLife Stadium, East Rutherford, NJ, USA\nWatch
-  (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (S
- panish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\n
- Spanish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group I\nResult: 🇫🇷 France 3-1 
+ 🇸🇳 Senegal\nKickoff: Tuesday, June 16, 2026 at 12:00 PM PT\nVenue:
+  MetLife Stadium, East Rutherford, NJ, USA\nWatch (English): FOX or FS1 
+ - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Un
+ iverso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol d
+ e Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -387,17 +398,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gi-iraq-norway@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260616T220000Z
 DTEND:20260617T001500Z
 SUMMARY:Group I: 🇮🇶 Iraq vs 🇳🇴 Norway
 LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
-DESCRIPTION:Stage: Group Stage - Group I\nKickoff: Tuesday, June 16, 2026
-  at 3:00 PM PT\nVenue: Gillette Stadium, Foxborough, MA, USA\nWatch (Eng
- lish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanis
- h): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpani
- sh radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group I\nResult: 🇮🇶 Iraq 1-4 🇳
+ 🇴 Norway\nKickoff: Tuesday, June 16, 2026 at 3:00 PM PT\nVenue: Gille
+ tte Stadium, Foxborough, MA, USA\nWatch (English): FOX or FS1 - streamin
+ g on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - s
+ treaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -409,17 +420,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gj-argentina-algeria@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260617T010000Z
 DTEND:20260617T031500Z
 SUMMARY:Group J: 🇦🇷 Argentina vs 🇩🇿 Algeria
 LOCATION:Arrowhead Stadium\, Kansas City\, MO\, USA
-DESCRIPTION:Stage: Group Stage - Group J\nKickoff: Tuesday, June 16, 2026
-  at 6:00 PM PT\nVenue: Arrowhead Stadium, Kansas City, MO, USA\nWatch (E
- nglish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Span
- ish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpa
- nish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group J\nResult: 🇦🇷 Argentina 3-0 
+ 🇩🇿 Algeria\nKickoff: Tuesday, June 16, 2026 at 6:00 PM PT\nVenue: 
+ Arrowhead Stadium, Kansas City, MO, USA\nWatch (English): FOX or FS1 - s
+ treaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Unive
+ rso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de P
+ rimera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -431,17 +443,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gj-austria-jordan@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260617T040000Z
 DTEND:20260617T061500Z
 SUMMARY:Group J: 🇦🇹 Austria vs 🇯🇴 Jordan
 LOCATION:Levi's Stadium\, Santa Clara\, CA\, USA
-DESCRIPTION:Stage: Group Stage - Group J\nKickoff: Tuesday, June 16, 2026
-  at 9:00 PM PT\nVenue: Levi's Stadium, Santa Clara, CA, USA\nWatch (Engl
- ish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish
- ): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanis
- h radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group J\nResult: 🇦🇹 Austria 3-1 
+ 🇯🇴 Jordan\nKickoff: Tuesday, June 16, 2026 at 9:00 PM PT\nVenue: L
+ evi's Stadium, Santa Clara, CA, USA\nWatch (English): FOX or FS1 - strea
+ ming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo 
+ - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Prime
+ ra
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -453,17 +466,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gk-portugal-drcongo@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260617T170000Z
 DTEND:20260617T191500Z
 SUMMARY:Group K: 🇵🇹 Portugal vs 🇨🇩 DR Congo
 LOCATION:NRG Stadium\, Houston\, TX\, USA
-DESCRIPTION:Stage: Group Stage - Group K\nKickoff: Wednesday, June 17, 20
- 26 at 10:00 AM PT\nVenue: NRG Stadium, Houston, TX, USA\nWatch (English)
- : FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): T
- elemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish ra
- dio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group K\nResult: 🇵🇹 Portugal 1-1 
+ 🇨🇩 DR Congo\nKickoff: Wednesday, June 17, 2026 at 10:00 AM PT\nVen
+ ue: NRG Stadium, Houston, TX, USA\nWatch (English): FOX or FS1 - streami
+ ng on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - 
+ streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -475,17 +488,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gl-england-croatia@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260617T200000Z
 DTEND:20260617T221500Z
 SUMMARY:Group L: 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs 🇭🇷 Croatia
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
-DESCRIPTION:Stage: Group Stage - Group L\nKickoff: Wednesday, June 17, 20
- 26 at 1:00 PM PT\nVenue: AT&T Stadium, Arlington, TX, USA\nWatch (Englis
- h): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish):
-  Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish 
- radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group L\nResult: 🏴󠁧󠁢󠁥󠁮
+ 󠁧󠁿 England 4-2 🇭🇷 Croatia\nKickoff: Wednesday, June 17, 2026
+  at 1:00 PM PT\nVenue: AT&T Stadium, Arlington, TX, USA\nWatch (English)
+ : FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): T
+ elemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish ra
+ dio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -497,17 +511,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gl-ghana-panama@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260617T230000Z
 DTEND:20260618T011500Z
 SUMMARY:Group L: 🇬🇭 Ghana vs 🇵🇦 Panama
 LOCATION:BMO Field\, Toronto\, Canada
-DESCRIPTION:Stage: Group Stage - Group L\nKickoff: Wednesday, June 17, 20
- 26 at 4:00 PM PT\nVenue: BMO Field, Toronto, Canada\nWatch (English): FO
- X or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telem
- undo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio:
-  Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group L\nResult: 🇬🇭 Ghana 1-0 🇵
+ 🇦 Panama\nKickoff: Wednesday, June 17, 2026 at 4:00 PM PT\nVenue: BMO
+  Field, Toronto, Canada\nWatch (English): FOX or FS1 - streaming on FOX 
+ One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming 
+ on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -519,17 +533,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gk-uzbekistan-colombia@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260618T020000Z
 DTEND:20260618T041500Z
 SUMMARY:Group K: 🇺🇿 Uzbekistan vs 🇨🇴 Colombia
 LOCATION:Estadio Azteca\, Mexico City\, Mexico
-DESCRIPTION:Stage: Group Stage - Group K\nKickoff: Wednesday, June 17, 20
- 26 at 7:00 PM PT\nVenue: Estadio Azteca, Mexico City, Mexico\nWatch (Eng
- lish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanis
- h): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpani
- sh radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group K\nResult: 🇺🇿 Uzbekistan 1-3
+  🇨🇴 Colombia\nKickoff: Wednesday, June 17, 2026 at 7:00 PM PT\nVen
+ ue: Estadio Azteca, Mexico City, Mexico\nWatch (English): FOX or FS1 - s
+ treaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Unive
+ rso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de P
+ rimera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -541,17 +556,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-ga-czechia-southafrica@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260618T160000Z
 DTEND:20260618T181500Z
 SUMMARY:Group A: 🇨🇿 Czechia vs 🇿🇦 South Africa
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-DESCRIPTION:Stage: Group Stage - Group A\nKickoff: Thursday, June 18, 202
- 6 at 9:00 AM PT\nVenue: Mercedes-Benz Stadium, Atlanta, GA, USA\nWatch (
- English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spa
- nish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSp
- anish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group A\nResult: 🇨🇿 Czechia 1-1 
+ 🇿🇦 South Africa\nKickoff: Thursday, June 18, 2026 at 9:00 AM PT\nV
+ enue: Mercedes-Benz Stadium, Atlanta, GA, USA\nWatch (English): FOX or F
+ S1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo /
+  Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbo
+ l de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -563,17 +579,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gb-switzerland-bosniaandherzegovina@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260618T190000Z
 DTEND:20260618T211500Z
 SUMMARY:Group B: 🇨🇭 Switzerland vs 🇧🇦 Bosnia and Herzegovina
 LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
-DESCRIPTION:Stage: Group Stage - Group B\nKickoff: Thursday, June 18, 202
- 6 at 12:00 PM PT\nVenue: SoFi Stadium, Inglewood, CA, USA\nWatch (Englis
- h): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish):
-  Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish 
- radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group B\nResult: 🇨🇭 Switzerland 4-
+ 1 🇧🇦 Bosnia and Herzegovina\nKickoff: Thursday, June 18, 2026 at 1
+ 2:00 PM PT\nVenue: SoFi Stadium, Inglewood, CA, USA\nWatch (English): FO
+ X or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telem
+ undo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio:
+  Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -585,17 +602,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gb-canada-qatar@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260618T220000Z
 DTEND:20260619T001500Z
 SUMMARY:Group B: 🇨🇦 Canada vs 🇶🇦 Qatar
 LOCATION:BC Place\, Vancouver\, Canada
-DESCRIPTION:Stage: Group Stage - Group B\nKickoff: Thursday, June 18, 202
- 6 at 3:00 PM PT\nVenue: BC Place, Vancouver, Canada\nWatch (English): FO
- X or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telem
- undo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio:
-  Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group B\nResult: 🇨🇦 Canada 6-0 
+ 🇶🇦 Qatar\nKickoff: Thursday, June 18, 2026 at 3:00 PM PT\nVenue: B
+ C Place, Vancouver, Canada\nWatch (English): FOX or FS1 - streaming on F
+ OX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streami
+ ng on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -607,17 +624,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-ga-mexico-southkorea@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260619T010000Z
 DTEND:20260619T031500Z
 SUMMARY:Group A: 🇲🇽 Mexico vs 🇰🇷 South Korea
 LOCATION:Estadio Akron\, Zapopan (Guadalajara)\, Mexico
-DESCRIPTION:Stage: Group Stage - Group A\nKickoff: Thursday, June 18, 202
- 6 at 6:00 PM PT\nVenue: Estadio Akron, Zapopan (Guadalajara), Mexico\nWa
- tch (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch
-  (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 8
- 3\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group A\nResult: 🇲🇽 Mexico 1-0 
+ 🇰🇷 South Korea\nKickoff: Thursday, June 18, 2026 at 6:00 PM PT\nVe
+ nue: Estadio Akron, Zapopan (Guadalajara), Mexico\nWatch (English): FOX 
+ or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemun
+ do / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: F
+ utbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -629,17 +647,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gd-usa-australia@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260619T190000Z
 DTEND:20260619T211500Z
 SUMMARY:Group D: 🇺🇸 USA vs 🇦🇺 Australia
 LOCATION:Lumen Field\, Seattle\, WA\, USA
-DESCRIPTION:Stage: Group Stage - Group D\nKickoff: Friday, June 19, 2026 
- at 12:00 PM PT\nVenue: Lumen Field, Seattle, WA, USA\nWatch (English): F
- OX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Tele
- mundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio
- : Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group D\nResult: 🇺🇸 USA 2-0 🇦
+ 🇺 Australia\nKickoff: Friday, June 19, 2026 at 12:00 PM PT\nVenue: Lu
+ men Field, Seattle, WA, USA\nWatch (English): FOX or FS1 - streaming on 
+ FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - stream
+ ing on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -651,18 +669,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gc-scotland-morocco@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260619T220000Z
 DTEND:20260620T001500Z
 SUMMARY:Group C: 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland vs 🇲🇦 Morocc
  o
 LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
-DESCRIPTION:Stage: Group Stage - Group C\nKickoff: Friday, June 19, 2026 
- at 3:00 PM PT\nVenue: Gillette Stadium, Foxborough, MA, USA\nWatch (Engl
- ish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish
- ): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanis
- h radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group C\nResult: 🏴󠁧󠁢󠁳󠁣
+ 󠁴󠁿 Scotland 0-1 🇲🇦 Morocco\nKickoff: Friday, June 19, 2026 a
+ t 3:00 PM PT\nVenue: Gillette Stadium, Foxborough, MA, USA\nWatch (Engli
+ sh): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish)
+ : Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish
+  radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -674,17 +693,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gc-brazil-haiti@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260620T003000Z
 DTEND:20260620T024500Z
 SUMMARY:Group C: 🇧🇷 Brazil vs 🇭🇹 Haiti
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA\, USA
-DESCRIPTION:Stage: Group Stage - Group C\nKickoff: Friday, June 19, 2026 
- at 5:30 PM PT\nVenue: Lincoln Financial Field, Philadelphia, PA, USA\nWa
- tch (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch
-  (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 8
- 3\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group C\nResult: 🇧🇷 Brazil 3-0 
+ 🇭🇹 Haiti\nKickoff: Friday, June 19, 2026 at 5:30 PM PT\nVenue: Lin
+ coln Financial Field, Philadelphia, PA, USA\nWatch (English): FOX or FS1
+  - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / U
+ niverso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol 
+ de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -696,17 +716,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gd-turkiye-paraguay@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260620T040000Z
 DTEND:20260620T061500Z
 SUMMARY:Group D: 🇹🇷 Turkiye vs 🇵🇾 Paraguay
 LOCATION:Levi's Stadium\, Santa Clara\, CA\, USA
-DESCRIPTION:Stage: Group Stage - Group D\nKickoff: Friday, June 19, 2026 
- at 9:00 PM PT\nVenue: Levi's Stadium, Santa Clara, CA, USA\nWatch (Engli
- sh): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish)
- : Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish
-  radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group D\nResult: 🇹🇷 Turkiye 0-1 
+ 🇵🇾 Paraguay\nKickoff: Friday, June 19, 2026 at 9:00 PM PT\nVenue: 
+ Levi's Stadium, Santa Clara, CA, USA\nWatch (English): FOX or FS1 - stre
+ aming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo
+  - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Prim
+ era
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -718,17 +739,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gf-netherlands-sweden@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260620T170000Z
 DTEND:20260620T191500Z
 SUMMARY:Group F: 🇳🇱 Netherlands vs 🇸🇪 Sweden
 LOCATION:NRG Stadium\, Houston\, TX\, USA
-DESCRIPTION:Stage: Group Stage - Group F\nKickoff: Saturday, June 20, 202
- 6 at 10:00 AM PT\nVenue: NRG Stadium, Houston, TX, USA\nWatch (English):
-  FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Te
- lemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish rad
- io: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group F\nResult: 🇳🇱 Netherlands 5-
+ 1 🇸🇪 Sweden\nKickoff: Saturday, June 20, 2026 at 10:00 AM PT\nVenu
+ e: NRG Stadium, Houston, TX, USA\nWatch (English): FOX or FS1 - streamin
+ g on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - s
+ treaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -740,17 +761,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-ge-germany-ivorycoast@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260620T200000Z
 DTEND:20260620T221500Z
 SUMMARY:Group E: 🇩🇪 Germany vs 🇨🇮 Ivory Coast
 LOCATION:BMO Field\, Toronto\, Canada
-DESCRIPTION:Stage: Group Stage - Group E\nKickoff: Saturday, June 20, 202
- 6 at 1:00 PM PT\nVenue: BMO Field, Toronto, Canada\nWatch (English): FOX
-  or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemu
- ndo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: 
- Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group E\nResult: 🇩🇪 Germany 2-1 
+ 🇨🇮 Ivory Coast\nKickoff: Saturday, June 20, 2026 at 1:00 PM PT\nVe
+ nue: BMO Field, Toronto, Canada\nWatch (English): FOX or FS1 - streaming
+  on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - st
+ reaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -762,17 +783,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-ge-ecuador-curacao@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260621T000000Z
 DTEND:20260621T021500Z
 SUMMARY:Group E: 🇪🇨 Ecuador vs 🇨🇼 Curacao
 LOCATION:Arrowhead Stadium\, Kansas City\, MO\, USA
-DESCRIPTION:Stage: Group Stage - Group E\nKickoff: Saturday, June 20, 202
- 6 at 5:00 PM PT\nVenue: Arrowhead Stadium, Kansas City, MO, USA\nWatch (
- English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spa
- nish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSp
- anish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group E\nResult: 🇪🇨 Ecuador 0-0 
+ 🇨🇼 Curacao\nKickoff: Saturday, June 20, 2026 at 5:00 PM PT\nVenue:
+  Arrowhead Stadium, Kansas City, MO, USA\nWatch (English): FOX or FS1 - 
+ streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Univ
+ erso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de 
+ Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -784,17 +806,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gf-tunisia-japan@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260621T040000Z
 DTEND:20260621T061500Z
 SUMMARY:Group F: 🇹🇳 Tunisia vs 🇯🇵 Japan
 LOCATION:Estadio BBVA\, Guadalupe (Monterrey)\, Mexico
-DESCRIPTION:Stage: Group Stage - Group F\nKickoff: Saturday, June 20, 202
- 6 at 9:00 PM PT\nVenue: Estadio BBVA, Guadalupe (Monterrey), Mexico\nWat
- ch (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch 
- (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83
- \nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group F\nResult: 🇹🇳 Tunisia 0-4 
+ 🇯🇵 Japan\nKickoff: Saturday, June 20, 2026 at 9:00 PM PT\nVenue: E
+ stadio BBVA, Guadalupe (Monterrey), Mexico\nWatch (English): FOX or FS1 
+ - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Un
+ iverso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol d
+ e Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -806,17 +829,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gh-spain-saudiarabia@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260621T160000Z
 DTEND:20260621T181500Z
 SUMMARY:Group H: 🇪🇸 Spain vs 🇸🇦 Saudi Arabia
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-DESCRIPTION:Stage: Group Stage - Group H\nKickoff: Sunday, June 21, 2026 
- at 9:00 AM PT\nVenue: Mercedes-Benz Stadium, Atlanta, GA, USA\nWatch (En
- glish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spani
- sh): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpan
- ish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group H\nResult: 🇪🇸 Spain 4-0 🇸
+ 🇦 Saudi Arabia\nKickoff: Sunday, June 21, 2026 at 9:00 AM PT\nVenue: 
+ Mercedes-Benz Stadium, Atlanta, GA, USA\nWatch (English): FOX or FS1 - s
+ treaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Unive
+ rso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de P
+ rimera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -828,17 +852,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gg-belgium-iran@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260621T190000Z
 DTEND:20260621T211500Z
 SUMMARY:Group G: 🇧🇪 Belgium vs 🇮🇷 Iran
 LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
-DESCRIPTION:Stage: Group Stage - Group G\nKickoff: Sunday, June 21, 2026 
- at 12:00 PM PT\nVenue: SoFi Stadium, Inglewood, CA, USA\nWatch (English)
- : FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): T
- elemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish ra
- dio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group G\nResult: 🇧🇪 Belgium 0-0 
+ 🇮🇷 Iran\nKickoff: Sunday, June 21, 2026 at 12:00 PM PT\nVenue: SoF
+ i Stadium, Inglewood, CA, USA\nWatch (English): FOX or FS1 - streaming o
+ n FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - stre
+ aming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -850,17 +874,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gh-uruguay-capeverde@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260621T220000Z
 DTEND:20260622T001500Z
 SUMMARY:Group H: 🇺🇾 Uruguay vs 🇨🇻 Cape Verde
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
-DESCRIPTION:Stage: Group Stage - Group H\nKickoff: Sunday, June 21, 2026 
- at 3:00 PM PT\nVenue: Hard Rock Stadium, Miami Gardens, FL, USA\nWatch (
- English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spa
- nish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSp
- anish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group H\nResult: 🇺🇾 Uruguay 2-2 
+ 🇨🇻 Cape Verde\nKickoff: Sunday, June 21, 2026 at 3:00 PM PT\nVenue
+ : Hard Rock Stadium, Miami Gardens, FL, USA\nWatch (English): FOX or FS1
+  - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / U
+ niverso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol 
+ de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -872,17 +897,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gg-newzealand-egypt@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260622T010000Z
 DTEND:20260622T031500Z
 SUMMARY:Group G: 🇳🇿 New Zealand vs 🇪🇬 Egypt
 LOCATION:BC Place\, Vancouver\, Canada
-DESCRIPTION:Stage: Group Stage - Group G\nKickoff: Sunday, June 21, 2026 
- at 6:00 PM PT\nVenue: BC Place, Vancouver, Canada\nWatch (English): FOX 
- or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemun
- do / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: F
- utbol de Primera
+DESCRIPTION:Stage: Group Stage - Group G\nResult: 🇳🇿 New Zealand 1-
+ 3 🇪🇬 Egypt\nKickoff: Sunday, June 21, 2026 at 6:00 PM PT\nVenue: B
+ C Place, Vancouver, Canada\nWatch (English): FOX or FS1 - streaming on F
+ OX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streami
+ ng on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -894,17 +919,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gj-argentina-austria@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260622T170000Z
 DTEND:20260622T191500Z
 SUMMARY:Group J: 🇦🇷 Argentina vs 🇦🇹 Austria
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
-DESCRIPTION:Stage: Group Stage - Group J\nKickoff: Monday, June 22, 2026 
- at 10:00 AM PT\nVenue: AT&T Stadium, Arlington, TX, USA\nWatch (English)
- : FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): T
- elemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish ra
- dio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group J\nResult: 🇦🇷 Argentina 2-0 
+ 🇦🇹 Austria\nKickoff: Monday, June 22, 2026 at 10:00 AM PT\nVenue: 
+ AT&T Stadium, Arlington, TX, USA\nWatch (English): FOX or FS1 - streamin
+ g on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - s
+ treaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -916,17 +941,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gi-france-iraq@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260622T210000Z
 DTEND:20260622T231500Z
 SUMMARY:Group I: 🇫🇷 France vs 🇮🇶 Iraq
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA\, USA
-DESCRIPTION:Stage: Group Stage - Group I\nKickoff: Monday, June 22, 2026 
- at 2:00 PM PT\nVenue: Lincoln Financial Field, Philadelphia, PA, USA\nWa
- tch (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch
-  (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 8
- 3\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group I\nResult: 🇫🇷 France 3-0 
+ 🇮🇶 Iraq\nKickoff: Monday, June 22, 2026 at 2:00 PM PT\nVenue: Linc
+ oln Financial Field, Philadelphia, PA, USA\nWatch (English): FOX or FS1 
+ - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Un
+ iverso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol d
+ e Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -938,17 +964,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gi-norway-senegal@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260623T000000Z
 DTEND:20260623T021500Z
 SUMMARY:Group I: 🇳🇴 Norway vs 🇸🇳 Senegal
 LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
-DESCRIPTION:Stage: Group Stage - Group I\nKickoff: Monday, June 22, 2026 
- at 5:00 PM PT\nVenue: MetLife Stadium, East Rutherford, NJ, USA\nWatch (
- English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spa
- nish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSp
- anish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group I\nResult: 🇳🇴 Norway 3-2 
+ 🇸🇳 Senegal\nKickoff: Monday, June 22, 2026 at 5:00 PM PT\nVenue: M
+ etLife Stadium, East Rutherford, NJ, USA\nWatch (English): FOX or FS1 - 
+ streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Univ
+ erso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de 
+ Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -960,17 +987,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gj-jordan-algeria@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260623T030000Z
 DTEND:20260623T051500Z
 SUMMARY:Group J: 🇯🇴 Jordan vs 🇩🇿 Algeria
 LOCATION:Levi's Stadium\, Santa Clara\, CA\, USA
-DESCRIPTION:Stage: Group Stage - Group J\nKickoff: Monday, June 22, 2026 
- at 8:00 PM PT\nVenue: Levi's Stadium, Santa Clara, CA, USA\nWatch (Engli
- sh): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish)
- : Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish
-  radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group J\nResult: 🇯🇴 Jordan 1-2 
+ 🇩🇿 Algeria\nKickoff: Monday, June 22, 2026 at 8:00 PM PT\nVenue: L
+ evi's Stadium, Santa Clara, CA, USA\nWatch (English): FOX or FS1 - strea
+ ming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo 
+ - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Prime
+ ra
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -982,17 +1010,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gk-portugal-uzbekistan@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260623T170000Z
 DTEND:20260623T191500Z
 SUMMARY:Group K: 🇵🇹 Portugal vs 🇺🇿 Uzbekistan
 LOCATION:NRG Stadium\, Houston\, TX\, USA
-DESCRIPTION:Stage: Group Stage - Group K\nKickoff: Tuesday, June 23, 2026
-  at 10:00 AM PT\nVenue: NRG Stadium, Houston, TX, USA\nWatch (English): 
- FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Tel
- emundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radi
- o: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group K\nResult: 🇵🇹 Portugal 5-0 
+ 🇺🇿 Uzbekistan\nKickoff: Tuesday, June 23, 2026 at 10:00 AM PT\nVen
+ ue: NRG Stadium, Houston, TX, USA\nWatch (English): FOX or FS1 - streami
+ ng on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - 
+ streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1004,17 +1032,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gl-england-ghana@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260623T200000Z
 DTEND:20260623T221500Z
 SUMMARY:Group L: 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs 🇬🇭 Ghana
 LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
-DESCRIPTION:Stage: Group Stage - Group L\nKickoff: Tuesday, June 23, 2026
-  at 1:00 PM PT\nVenue: Gillette Stadium, Foxborough, MA, USA\nWatch (Eng
- lish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanis
- h): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpani
- sh radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group L\nResult: 🏴󠁧󠁢󠁥󠁮
+ 󠁧󠁿 England 0-0 🇬🇭 Ghana\nKickoff: Tuesday, June 23, 2026 at 
+ 1:00 PM PT\nVenue: Gillette Stadium, Foxborough, MA, USA\nWatch (English
+ ): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): 
+ Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish r
+ adio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1026,17 +1055,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gl-panama-croatia@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260623T230000Z
 DTEND:20260624T011500Z
 SUMMARY:Group L: 🇵🇦 Panama vs 🇭🇷 Croatia
 LOCATION:BMO Field\, Toronto\, Canada
-DESCRIPTION:Stage: Group Stage - Group L\nKickoff: Tuesday, June 23, 2026
-  at 4:00 PM PT\nVenue: BMO Field, Toronto, Canada\nWatch (English): FOX 
- or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemun
- do / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: F
- utbol de Primera
+DESCRIPTION:Stage: Group Stage - Group L\nResult: 🇵🇦 Panama 0-1 
+ 🇭🇷 Croatia\nKickoff: Tuesday, June 23, 2026 at 4:00 PM PT\nVenue: 
+ BMO Field, Toronto, Canada\nWatch (English): FOX or FS1 - streaming on F
+ OX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streami
+ ng on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1048,17 +1077,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gk-colombia-drcongo@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260624T020000Z
 DTEND:20260624T041500Z
 SUMMARY:Group K: 🇨🇴 Colombia vs 🇨🇩 DR Congo
 LOCATION:Estadio Akron\, Zapopan (Guadalajara)\, Mexico
-DESCRIPTION:Stage: Group Stage - Group K\nKickoff: Tuesday, June 23, 2026
-  at 7:00 PM PT\nVenue: Estadio Akron, Zapopan (Guadalajara), Mexico\nWat
- ch (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch 
- (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83
- \nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group K\nResult: 🇨🇴 Colombia 1-0 
+ 🇨🇩 DR Congo\nKickoff: Tuesday, June 23, 2026 at 7:00 PM PT\nVenue:
+  Estadio Akron, Zapopan (Guadalajara), Mexico\nWatch (English): FOX or F
+ S1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo /
+  Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbo
+ l de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1070,18 +1100,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gb-switzerland-canada@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260624T190000Z
 DTEND:20260624T211500Z
 SUMMARY:Group B: 🇨🇭 Switzerland vs 🇨🇦 Canada
 LOCATION:BC Place\, Vancouver\, Canada
-DESCRIPTION:Stage: Group Stage - Group B\nKickoff: Wednesday, June 24, 20
- 26 at 12:00 PM PT\nVenue: BC Place, Vancouver, Canada\nWatch (English): 
- FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Tel
- emundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - 
- simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol 
- de Primera
+DESCRIPTION:Stage: Group Stage - Group B\nResult: 🇨🇭 Switzerland 2-
+ 1 🇨🇦 Canada\nKickoff: Wednesday, June 24, 2026 at 12:00 PM PT\nVen
+ ue: BC Place, Vancouver, Canada\nWatch (English): FOX or FS1 - streaming
+  on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - st
+ reaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous kickoff\,
+  check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1093,18 +1123,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gb-bosniaandherzegovina-qatar@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260624T190000Z
 DTEND:20260624T211500Z
 SUMMARY:Group B: 🇧🇦 Bosnia and Herzegovina vs 🇶🇦 Qatar
 LOCATION:Lumen Field\, Seattle\, WA\, USA
-DESCRIPTION:Stage: Group Stage - Group B\nKickoff: Wednesday, June 24, 20
- 26 at 12:00 PM PT\nVenue: Lumen Field, Seattle, WA, USA\nWatch (English)
- : FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): T
- elemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 
- - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbo
- l de Primera
+DESCRIPTION:Stage: Group Stage - Group B\nResult: 🇧🇦 Bosnia and Her
+ zegovina 3-1 🇶🇦 Qatar\nKickoff: Wednesday, June 24, 2026 at 12:00 
+ PM PT\nVenue: Lumen Field, Seattle, WA, USA\nWatch (English): FOX or FS1
+  - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / U
+ niverso - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneo
+ us kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1116,18 +1146,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gc-scotland-brazil@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260624T220000Z
 DTEND:20260625T001500Z
 SUMMARY:Group C: 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland vs 🇧🇷 Brazil
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
-DESCRIPTION:Stage: Group Stage - Group C\nKickoff: Wednesday, June 24, 20
- 26 at 3:00 PM PT\nVenue: Hard Rock Stadium, Miami Gardens, FL, USA\nWatc
- h (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (
- Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 
- or Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish r
- adio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group C\nResult: 🏴󠁧󠁢󠁳󠁣
+ 󠁴󠁿 Scotland 0-3 🇧🇷 Brazil\nKickoff: Wednesday, June 24, 2026
+  at 3:00 PM PT\nVenue: Hard Rock Stadium, Miami Gardens, FL, USA\nWatch 
+ (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Sp
+ anish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or
+  Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish rad
+ io: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1139,18 +1170,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gc-morocco-haiti@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260624T220000Z
 DTEND:20260625T001500Z
 SUMMARY:Group C: 🇲🇦 Morocco vs 🇭🇹 Haiti
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-DESCRIPTION:Stage: Group Stage - Group C\nKickoff: Wednesday, June 24, 20
- 26 at 3:00 PM PT\nVenue: Mercedes-Benz Stadium, Atlanta, GA, USA\nWatch 
- (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Sp
- anish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or
-  Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish rad
- io: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group C\nResult: 🇲🇦 Morocco 4-2 
+ 🇭🇹 Haiti\nKickoff: Wednesday, June 24, 2026 at 3:00 PM PT\nVenue: 
+ Mercedes-Benz Stadium, Atlanta, GA, USA\nWatch (English): FOX or FS1 - s
+ treaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Unive
+ rso - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous k
+ ickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1162,18 +1193,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-ga-czechia-mexico@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260625T010000Z
 DTEND:20260625T031500Z
 SUMMARY:Group A: 🇨🇿 Czechia vs 🇲🇽 Mexico
 LOCATION:Estadio Azteca\, Mexico City\, Mexico
-DESCRIPTION:Stage: Group Stage - Group A\nKickoff: Wednesday, June 24, 20
- 26 at 6:00 PM PT\nVenue: Estadio Azteca, Mexico City, Mexico\nWatch (Eng
- lish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanis
- h): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch.
-  157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: 
- Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group A\nResult: 🇨🇿 Czechia 0-3 
+ 🇲🇽 Mexico\nKickoff: Wednesday, June 24, 2026 at 6:00 PM PT\nVenue:
+  Estadio Azteca, Mexico City, Mexico\nWatch (English): FOX or FS1 - stre
+ aming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo
+  - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous kick
+ off\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1185,18 +1216,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-ga-southafrica-southkorea@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260625T010000Z
 DTEND:20260625T031500Z
 SUMMARY:Group A: 🇿🇦 South Africa vs 🇰🇷 South Korea
 LOCATION:Estadio BBVA\, Guadalupe (Monterrey)\, Mexico
-DESCRIPTION:Stage: Group Stage - Group A\nKickoff: Wednesday, June 24, 20
- 26 at 6:00 PM PT\nVenue: Estadio BBVA, Guadalupe (Monterrey), Mexico\nWa
- tch (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch
-  (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 8
- 3 or Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish
-  radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group A\nResult: 🇿🇦 South Africa 1
+ -0 🇰🇷 South Korea\nKickoff: Wednesday, June 24, 2026 at 6:00 PM PT
+ \nVenue: Estadio BBVA, Guadalupe (Monterrey), Mexico\nWatch (English): F
+ OX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Tele
+ mundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - s
+ imultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol d
+ e Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1208,18 +1240,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-ge-ecuador-germany@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260625T200000Z
 DTEND:20260625T221500Z
 SUMMARY:Group E: 🇪🇨 Ecuador vs 🇩🇪 Germany
 LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
-DESCRIPTION:Stage: Group Stage - Group E\nKickoff: Thursday, June 25, 202
- 6 at 1:00 PM PT\nVenue: MetLife Stadium, East Rutherford, NJ, USA\nWatch
-  (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (S
- panish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 o
- r Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish ra
- dio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group E\nResult: 🇪🇨 Ecuador 2-1 
+ 🇩🇪 Germany\nKickoff: Thursday, June 25, 2026 at 1:00 PM PT\nVenue:
+  MetLife Stadium, East Rutherford, NJ, USA\nWatch (English): FOX or FS1 
+ - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Un
+ iverso - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneou
+ s kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1231,18 +1263,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-ge-curacao-ivorycoast@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260625T200000Z
 DTEND:20260625T221500Z
 SUMMARY:Group E: 🇨🇼 Curacao vs 🇨🇮 Ivory Coast
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA\, USA
-DESCRIPTION:Stage: Group Stage - Group E\nKickoff: Thursday, June 25, 202
- 6 at 1:00 PM PT\nVenue: Lincoln Financial Field, Philadelphia, PA, USA\n
- Watch (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWat
- ch (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch.
-  83 or Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpani
- sh radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group E\nResult: 🇨🇼 Curacao 0-2 
+ 🇨🇮 Ivory Coast\nKickoff: Thursday, June 25, 2026 at 1:00 PM PT\nVe
+ nue: Lincoln Financial Field, Philadelphia, PA, USA\nWatch (English): FO
+ X or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telem
+ undo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - si
+ multaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de
+  Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1254,18 +1287,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gf-japan-sweden@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260625T230000Z
 DTEND:20260626T011500Z
 SUMMARY:Group F: 🇯🇵 Japan vs 🇸🇪 Sweden
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
-DESCRIPTION:Stage: Group Stage - Group F\nKickoff: Thursday, June 25, 202
- 6 at 4:00 PM PT\nVenue: AT&T Stadium, Arlington, TX, USA\nWatch (English
- ): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): 
- Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157
-  - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futb
- ol de Primera
+DESCRIPTION:Stage: Group Stage - Group F\nResult: 🇯🇵 Japan 1-1 🇸
+ 🇪 Sweden\nKickoff: Thursday, June 25, 2026 at 4:00 PM PT\nVenue: AT&T
+  Stadium, Arlington, TX, USA\nWatch (English): FOX or FS1 - streaming on
+  FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - strea
+ ming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous kickoff\, ch
+ eck SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1277,18 +1310,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gf-tunisia-netherlands@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260625T230000Z
 DTEND:20260626T011500Z
 SUMMARY:Group F: 🇹🇳 Tunisia vs 🇳🇱 Netherlands
 LOCATION:Arrowhead Stadium\, Kansas City\, MO\, USA
-DESCRIPTION:Stage: Group Stage - Group F\nKickoff: Thursday, June 25, 202
- 6 at 4:00 PM PT\nVenue: Arrowhead Stadium, Kansas City, MO, USA\nWatch (
- English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spa
- nish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or 
- Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radi
- o: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group F\nResult: 🇹🇳 Tunisia 1-3 
+ 🇳🇱 Netherlands\nKickoff: Thursday, June 25, 2026 at 4:00 PM PT\nVe
+ nue: Arrowhead Stadium, Kansas City, MO, USA\nWatch (English): FOX or FS
+ 1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / 
+ Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultane
+ ous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primer
+ a
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1300,18 +1334,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gd-turkiye-usa@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260626T020000Z
 DTEND:20260626T041500Z
 SUMMARY:Group D: 🇹🇷 Turkiye vs 🇺🇸 USA
 LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
-DESCRIPTION:Stage: Group Stage - Group D\nKickoff: Thursday, June 25, 202
- 6 at 7:00 PM PT\nVenue: SoFi Stadium, Inglewood, CA, USA\nWatch (English
- ): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): 
- Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157
-  - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futb
- ol de Primera
+DESCRIPTION:Stage: Group Stage - Group D\nResult: 🇹🇷 Turkiye 3-2 
+ 🇺🇸 USA\nKickoff: Thursday, June 25, 2026 at 7:00 PM PT\nVenue: SoF
+ i Stadium, Inglewood, CA, USA\nWatch (English): FOX or FS1 - streaming o
+ n FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - stre
+ aming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous kickoff\, c
+ heck SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1323,18 +1357,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gd-paraguay-australia@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260626T020000Z
 DTEND:20260626T041500Z
 SUMMARY:Group D: 🇵🇾 Paraguay vs 🇦🇺 Australia
 LOCATION:Levi's Stadium\, Santa Clara\, CA\, USA
-DESCRIPTION:Stage: Group Stage - Group D\nKickoff: Thursday, June 25, 202
- 6 at 7:00 PM PT\nVenue: Levi's Stadium, Santa Clara, CA, USA\nWatch (Eng
- lish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanis
- h): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch.
-  157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: 
- Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group D\nResult: 🇵🇾 Paraguay 0-0 
+ 🇦🇺 Australia\nKickoff: Thursday, June 25, 2026 at 7:00 PM PT\nVenu
+ e: Levi's Stadium, Santa Clara, CA, USA\nWatch (English): FOX or FS1 - s
+ treaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Unive
+ rso - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous k
+ ickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1346,18 +1380,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gi-norway-france@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260626T190000Z
 DTEND:20260626T211500Z
 SUMMARY:Group I: 🇳🇴 Norway vs 🇫🇷 France
 LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
-DESCRIPTION:Stage: Group Stage - Group I\nKickoff: Friday, June 26, 2026 
- at 12:00 PM PT\nVenue: Gillette Stadium, Foxborough, MA, USA\nWatch (Eng
- lish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanis
- h): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch.
-  157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: 
- Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group I\nResult: 🇳🇴 Norway 1-4 
+ 🇫🇷 France\nKickoff: Friday, June 26, 2026 at 12:00 PM PT\nVenue: G
+ illette Stadium, Foxborough, MA, USA\nWatch (English): FOX or FS1 - stre
+ aming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo
+  - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous kick
+ off\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1369,18 +1403,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gi-senegal-iraq@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260626T190000Z
 DTEND:20260626T211500Z
 SUMMARY:Group I: 🇸🇳 Senegal vs 🇮🇶 Iraq
 LOCATION:BMO Field\, Toronto\, Canada
-DESCRIPTION:Stage: Group Stage - Group I\nKickoff: Friday, June 26, 2026 
- at 12:00 PM PT\nVenue: BMO Field, Toronto, Canada\nWatch (English): FOX 
- or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemun
- do / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simu
- ltaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de P
- rimera
+DESCRIPTION:Stage: Group Stage - Group I\nResult: 🇸🇳 Senegal 5-0 
+ 🇮🇶 Iraq\nKickoff: Friday, June 26, 2026 at 12:00 PM PT\nVenue: BMO
+  Field, Toronto, Canada\nWatch (English): FOX or FS1 - streaming on FOX 
+ One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming 
+ on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous kickoff\, check S
+ iriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1392,18 +1426,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gh-capeverde-saudiarabia@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260627T000000Z
 DTEND:20260627T021500Z
 SUMMARY:Group H: 🇨🇻 Cape Verde vs 🇸🇦 Saudi Arabia
 LOCATION:NRG Stadium\, Houston\, TX\, USA
-DESCRIPTION:Stage: Group Stage - Group H\nKickoff: Friday, June 26, 2026 
- at 5:00 PM PT\nVenue: NRG Stadium, Houston, TX, USA\nWatch (English): FO
- X or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telem
- undo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - si
- multaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de
-  Primera
+DESCRIPTION:Stage: Group Stage - Group H\nResult: 🇨🇻 Cape Verde 0-0
+  🇸🇦 Saudi Arabia\nKickoff: Friday, June 26, 2026 at 5:00 PM PT\nVe
+ nue: NRG Stadium, Houston, TX, USA\nWatch (English): FOX or FS1 - stream
+ ing on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo -
+  streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous kickof
+ f\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1415,18 +1449,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gh-uruguay-spain@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260627T000000Z
 DTEND:20260627T021500Z
 SUMMARY:Group H: 🇺🇾 Uruguay vs 🇪🇸 Spain
 LOCATION:Estadio Akron\, Zapopan (Guadalajara)\, Mexico
-DESCRIPTION:Stage: Group Stage - Group H\nKickoff: Friday, June 26, 2026 
- at 5:00 PM PT\nVenue: Estadio Akron, Zapopan (Guadalajara), Mexico\nWatc
- h (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (
- Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 
- or Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish r
- adio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group H\nResult: 🇺🇾 Uruguay 0-1 
+ 🇪🇸 Spain\nKickoff: Friday, June 26, 2026 at 5:00 PM PT\nVenue: Est
+ adio Akron, Zapopan (Guadalajara), Mexico\nWatch (English): FOX or FS1 -
+  streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Uni
+ verso - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous
+  kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1438,18 +1472,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gg-egypt-iran@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260627T030000Z
 DTEND:20260627T051500Z
 SUMMARY:Group G: 🇪🇬 Egypt vs 🇮🇷 Iran
 LOCATION:Lumen Field\, Seattle\, WA\, USA
-DESCRIPTION:Stage: Group Stage - Group G\nKickoff: Friday, June 26, 2026 
- at 8:00 PM PT\nVenue: Lumen Field, Seattle, WA, USA\nWatch (English): FO
- X or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telem
- undo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - si
- multaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de
-  Primera
+DESCRIPTION:Stage: Group Stage - Group G\nResult: 🇪🇬 Egypt 1-1 🇮
+ 🇷 Iran\nKickoff: Friday, June 26, 2026 at 8:00 PM PT\nVenue: Lumen Fi
+ eld, Seattle, WA, USA\nWatch (English): FOX or FS1 - streaming on FOX On
+ e & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming on
+  Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous kickoff\, check Sir
+ iusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1460,18 +1494,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gg-newzealand-belgium@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260627T030000Z
 DTEND:20260627T051500Z
 SUMMARY:Group G: 🇳🇿 New Zealand vs 🇧🇪 Belgium
 LOCATION:BC Place\, Vancouver\, Canada
-DESCRIPTION:Stage: Group Stage - Group G\nKickoff: Friday, June 26, 2026 
- at 8:00 PM PT\nVenue: BC Place, Vancouver, Canada\nWatch (English): FOX 
- or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemun
- do / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simu
- ltaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de P
- rimera
+DESCRIPTION:Stage: Group Stage - Group G\nResult: 🇳🇿 New Zealand 1-
+ 5 🇧🇪 Belgium\nKickoff: Friday, June 26, 2026 at 8:00 PM PT\nVenue:
+  BC Place, Vancouver, Canada\nWatch (English): FOX or FS1 - streaming on
+  FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - strea
+ ming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous kickoff\, ch
+ eck SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1483,18 +1517,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gl-panama-england@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260627T210000Z
 DTEND:20260627T231500Z
 SUMMARY:Group L: 🇵🇦 Panama vs 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England
 LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
-DESCRIPTION:Stage: Group Stage - Group L\nKickoff: Saturday, June 27, 202
- 6 at 2:00 PM PT\nVenue: MetLife Stadium, East Rutherford, NJ, USA\nWatch
-  (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (S
- panish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 o
- r Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish ra
- dio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group L\nResult: 🇵🇦 Panama 0-2 
+ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England\nKickoff: Saturday, June 27, 2026 a
+ t 2:00 PM PT\nVenue: MetLife Stadium, East Rutherford, NJ, USA\nWatch (E
+ nglish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Span
+ ish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or C
+ h. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio
+ : Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1506,18 +1541,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gl-croatia-ghana@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260627T210000Z
 DTEND:20260627T231500Z
 SUMMARY:Group L: 🇭🇷 Croatia vs 🇬🇭 Ghana
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA\, USA
-DESCRIPTION:Stage: Group Stage - Group L\nKickoff: Saturday, June 27, 202
- 6 at 2:00 PM PT\nVenue: Lincoln Financial Field, Philadelphia, PA, USA\n
- Watch (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWat
- ch (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch.
-  83 or Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpani
- sh radio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group L\nResult: 🇭🇷 Croatia 2-1 
+ 🇬🇭 Ghana\nKickoff: Saturday, June 27, 2026 at 2:00 PM PT\nVenue: L
+ incoln Financial Field, Philadelphia, PA, USA\nWatch (English): FOX or F
+ S1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo /
+  Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultan
+ eous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Prime
+ ra
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1529,18 +1565,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gk-colombia-portugal@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260627T233000Z
 DTEND:20260628T014500Z
 SUMMARY:Group K: 🇨🇴 Colombia vs 🇵🇹 Portugal
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
-DESCRIPTION:Stage: Group Stage - Group K\nKickoff: Saturday, June 27, 202
- 6 at 4:30 PM PT\nVenue: Hard Rock Stadium, Miami Gardens, FL, USA\nWatch
-  (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (S
- panish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 o
- r Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish ra
- dio: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group K\nResult: 🇨🇴 Colombia 0-0 
+ 🇵🇹 Portugal\nKickoff: Saturday, June 27, 2026 at 4:30 PM PT\nVenue
+ : Hard Rock Stadium, Miami Gardens, FL, USA\nWatch (English): FOX or FS1
+  - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / U
+ niverso - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneo
+ us kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1552,18 +1588,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gk-drcongo-uzbekistan@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260627T233000Z
 DTEND:20260628T014500Z
 SUMMARY:Group K: 🇨🇩 DR Congo vs 🇺🇿 Uzbekistan
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-DESCRIPTION:Stage: Group Stage - Group K\nKickoff: Saturday, June 27, 202
- 6 at 4:30 PM PT\nVenue: Mercedes-Benz Stadium, Atlanta, GA, USA\nWatch (
- English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spa
- nish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or 
- Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radi
- o: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group K\nResult: 🇨🇩 DR Congo 3-1 
+ 🇺🇿 Uzbekistan\nKickoff: Saturday, June 27, 2026 at 4:30 PM PT\nVen
+ ue: Mercedes-Benz Stadium, Atlanta, GA, USA\nWatch (English): FOX or FS1
+  - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / U
+ niverso - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneo
+ us kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1575,18 +1611,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gj-algeria-austria@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260628T020000Z
 DTEND:20260628T041500Z
 SUMMARY:Group J: 🇩🇿 Algeria vs 🇦🇹 Austria
 LOCATION:Arrowhead Stadium\, Kansas City\, MO\, USA
-DESCRIPTION:Stage: Group Stage - Group J\nKickoff: Saturday, June 27, 202
- 6 at 7:00 PM PT\nVenue: Arrowhead Stadium, Kansas City, MO, USA\nWatch (
- English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spa
- nish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or 
- Ch. 157 - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radi
- o: Futbol de Primera
+DESCRIPTION:Stage: Group Stage - Group J\nResult: 🇩🇿 Algeria 3-3 
+ 🇦🇹 Austria\nKickoff: Saturday, June 27, 2026 at 7:00 PM PT\nVenue:
+  Arrowhead Stadium, Kansas City, MO, USA\nWatch (English): FOX or FS1 - 
+ streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Univ
+ erso - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous 
+ kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1598,18 +1634,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-gj-jordan-argentina@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260628T020000Z
 DTEND:20260628T041500Z
 SUMMARY:Group J: 🇯🇴 Jordan vs 🇦🇷 Argentina
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
-DESCRIPTION:Stage: Group Stage - Group J\nKickoff: Saturday, June 27, 202
- 6 at 7:00 PM PT\nVenue: AT&T Stadium, Arlington, TX, USA\nWatch (English
- ): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): 
- Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157
-  - simultaneous kickoff\, check SiriusXM.com/Sports\nSpanish radio: Futb
- ol de Primera
+DESCRIPTION:Stage: Group Stage - Group J\nResult: 🇯🇴 Jordan 1-3 
+ 🇦🇷 Argentina\nKickoff: Saturday, June 27, 2026 at 7:00 PM PT\nVenu
+ e: AT&T Stadium, Arlington, TX, USA\nWatch (English): FOX or FS1 - strea
+ ming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo 
+ - streaming on Peacock\nSiriusXM: Ch. 83 or Ch. 157 - simultaneous kicko
+ ff\, check SiriusXM.com/Sports\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1621,18 +1657,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-73@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260628T190000Z
 DTEND:20260628T214500Z
 SUMMARY:Round of 32: 🇿🇦 South Africa vs 🇨🇦 Canada
 LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
-DESCRIPTION:Stage: Round of 32 (Match 73)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Sunday, June 28, 2026 at 12:00 PM PT\nVenue: SoFi Stadium, Inglewoo
- d, CA, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Spo
- rts App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nS
- iriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 73)\nResult: 🇿🇦 South Africa 
+ 0-1 🇨🇦 Canada\nKickoff: Sunday, June 28, 2026 at 12:00 PM PT\nVenu
+ e: SoFi Stadium, Inglewood, CA, USA\nWatch (English): FOX or FS1 - strea
+ ming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo 
+ - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Prime
+ ra
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1644,18 +1680,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-76@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260629T170000Z
 DTEND:20260629T194500Z
 SUMMARY:Round of 32: 🇧🇷 Brazil vs 🇯🇵 Japan
 LOCATION:NRG Stadium\, Houston\, TX\, USA
-DESCRIPTION:Stage: Round of 32 (Match 76)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Monday, June 29, 2026 at 10:00 AM PT\nVenue: NRG Stadium, Houston, 
- TX, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sports
-  App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nSiri
- usXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 76)\nResult: 🇧🇷 Brazil 2-1 
+ 🇯🇵 Japan\nKickoff: Monday, June 29, 2026 at 10:00 AM PT\nVenue: NR
+ G Stadium, Houston, TX, USA\nWatch (English): FOX or FS1 - streaming on 
+ FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - stream
+ ing on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1667,18 +1702,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-74@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260629T203000Z
 DTEND:20260629T231500Z
 SUMMARY:Round of 32: 🇩🇪 Germany vs 🇵🇾 Paraguay
 LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
-DESCRIPTION:Stage: Round of 32 (Match 74)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Monday, June 29, 2026 at 1:30 PM PT\nVenue: Gillette Stadium, Foxbo
- rough, MA, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX
-  Sports App\nWatch (Spanish): Telemundo / Universo - streaming on Peacoc
- k\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 74)\nResult: 🇩🇪 Germany 1-1 (
+ Paraguay won 4-3 on penalties) 🇵🇾 Paraguay\nKickoff: Monday, June 
+ 29, 2026 at 1:30 PM PT\nVenue: Gillette Stadium, Foxborough, MA, USA\nWa
+ tch (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch
+  (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 8
+ 3\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1690,18 +1725,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-75@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260630T010000Z
 DTEND:20260630T034500Z
 SUMMARY:Round of 32: 🇳🇱 Netherlands vs 🇲🇦 Morocco
 LOCATION:Estadio BBVA\, Guadalupe (Monterrey)\, Mexico
-DESCRIPTION:Stage: Round of 32 (Match 75)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Monday, June 29, 2026 at 6:00 PM PT\nVenue: Estadio BBVA, Guadalupe
-  (Monterrey), Mexico\nWatch (English): FOX or FS1 - streaming on FOX One
-  & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming on 
- Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 75)\nResult: 🇳🇱 Netherlands 1
+ -1 (Morocco won 3-2 on penalties) 🇲🇦 Morocco\nKickoff: Monday, Jun
+ e 29, 2026 at 6:00 PM PT\nVenue: Estadio BBVA, Guadalupe (Monterrey), Me
+ xico\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sports Ap
+ p\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusX
+ M: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1713,18 +1748,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-78@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260630T170000Z
 DTEND:20260630T194500Z
 SUMMARY:Round of 32: 🇨🇮 Ivory Coast vs 🇳🇴 Norway
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
-DESCRIPTION:Stage: Round of 32 (Match 78)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Tuesday, June 30, 2026 at 10:00 AM PT\nVenue: AT&T Stadium, Arlingt
- on, TX, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sp
- orts App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\n
- SiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 78)\nResult: 🇨🇮 Ivory Coast 1
+ -2 🇳🇴 Norway\nKickoff: Tuesday, June 30, 2026 at 10:00 AM PT\nVenu
+ e: AT&T Stadium, Arlington, TX, USA\nWatch (English): FOX or FS1 - strea
+ ming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo 
+ - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Prime
+ ra
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1736,18 +1771,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-77@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260630T210000Z
 DTEND:20260630T234500Z
 SUMMARY:Round of 32: 🇫🇷 France vs 🇸🇪 Sweden
 LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
-DESCRIPTION:Stage: Round of 32 (Match 77)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Tuesday, June 30, 2026 at 2:00 PM PT\nVenue: MetLife Stadium, East 
- Rutherford, NJ, USA\nWatch (English): FOX or FS1 - streaming on FOX One 
- & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming on P
- eacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 77)\nResult: 🇫🇷 France 3-0 
+ 🇸🇪 Sweden\nKickoff: Tuesday, June 30, 2026 at 2:00 PM PT\nVenue: M
+ etLife Stadium, East Rutherford, NJ, USA\nWatch (English): FOX or FS1 - 
+ streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Univ
+ erso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de 
+ Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1759,18 +1794,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-79@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260701T010000Z
 DTEND:20260701T034500Z
 SUMMARY:Round of 32: 🇲🇽 Mexico vs 🇪🇨 Ecuador
 LOCATION:Estadio Azteca\, Mexico City\, Mexico
-DESCRIPTION:Stage: Round of 32 (Match 79)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Tuesday, June 30, 2026 at 6:00 PM PT\nVenue: Estadio Azteca, Mexico
-  City, Mexico\nWatch (English): FOX or FS1 - streaming on FOX One & FOX 
- Sports App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock
- \nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 79)\nResult: 🇲🇽 Mexico 2-0 
+ 🇪🇨 Ecuador\nKickoff: Tuesday, June 30, 2026 at 6:00 PM PT\nVenue: 
+ Estadio Azteca, Mexico City, Mexico\nWatch (English): FOX or FS1 - strea
+ ming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo 
+ - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Prime
+ ra
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1782,19 +1817,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-80@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260701T160000Z
 DTEND:20260701T184500Z
 SUMMARY:Round of 32: 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs 🇨🇩 DR 
  Congo
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-DESCRIPTION:Stage: Round of 32 (Match 80)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Wednesday, July 1, 2026 at 9:00 AM PT\nVenue: Mercedes-Benz Stadium
- , Atlanta, GA, USA\nWatch (English): FOX or FS1 - streaming on FOX One &
-  FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming on Pe
- acock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 80)\nResult: 🏴󠁧󠁢󠁥󠁮
+ 󠁧󠁿 England 2-1 🇨🇩 DR Congo\nKickoff: Wednesday, July 1, 2026
+  at 9:00 AM PT\nVenue: Mercedes-Benz Stadium, Atlanta, GA, USA\nWatch (E
+ nglish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Span
+ ish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpa
+ nish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1806,18 +1841,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-82@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260701T200000Z
 DTEND:20260701T224500Z
 SUMMARY:Round of 32: 🇧🇪 Belgium vs 🇸🇳 Senegal
 LOCATION:Lumen Field\, Seattle\, WA\, USA
-DESCRIPTION:Stage: Round of 32 (Match 82)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Wednesday, July 1, 2026 at 1:00 PM PT\nVenue: Lumen Field, Seattle,
-  WA, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sport
- s App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nSir
- iusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 82)\nResult: 🇧🇪 Belgium 3-2 
+ 🇸🇳 Senegal\nKickoff: Wednesday, July 1, 2026 at 1:00 PM PT\nVenue:
+  Lumen Field, Seattle, WA, USA\nWatch (English): FOX or FS1 - streaming 
+ on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - str
+ eaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1829,18 +1863,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-81@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260702T000000Z
 DTEND:20260702T024500Z
 SUMMARY:Round of 32: 🇺🇸 USA vs 🇧🇦 Bosnia and Herzegovina
 LOCATION:Levi's Stadium\, Santa Clara\, CA\, USA
-DESCRIPTION:Stage: Round of 32 (Match 81)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Wednesday, July 1, 2026 at 5:00 PM PT\nVenue: Levi's Stadium, Santa
-  Clara, CA, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FO
- X Sports App\nWatch (Spanish): Telemundo / Universo - streaming on Peaco
- ck\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 81)\nResult: 🇺🇸 USA 2-0 🇧
+ 🇦 Bosnia and Herzegovina\nKickoff: Wednesday, July 1, 2026 at 5:00 PM
+  PT\nVenue: Levi's Stadium, Santa Clara, CA, USA\nWatch (English): FOX o
+ r FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemund
+ o / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Fu
+ tbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1852,18 +1886,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-84@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260702T190000Z
 DTEND:20260702T214500Z
 SUMMARY:Round of 32: 🇪🇸 Spain vs 🇦🇹 Austria
 LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
-DESCRIPTION:Stage: Round of 32 (Match 84)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Thursday, July 2, 2026 at 12:00 PM PT\nVenue: SoFi Stadium, Inglewo
- od, CA, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sp
- orts App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\n
- SiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 84)\nResult: 🇪🇸 Spain 3-0 
+ 🇦🇹 Austria\nKickoff: Thursday, July 2, 2026 at 12:00 PM PT\nVenue:
+  SoFi Stadium, Inglewood, CA, USA\nWatch (English): FOX or FS1 - streami
+ ng on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - 
+ streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1875,18 +1908,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-83@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260702T230000Z
 DTEND:20260703T014500Z
 SUMMARY:Round of 32: 🇵🇹 Portugal vs 🇭🇷 Croatia
 LOCATION:BMO Field\, Toronto\, Canada
-DESCRIPTION:Stage: Round of 32 (Match 83)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Thursday, July 2, 2026 at 4:00 PM PT\nVenue: BMO Field, Toronto, Ca
- nada\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sports Ap
- p\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusX
- M: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 83)\nResult: 🇵🇹 Portugal 2-1 
+ 🇭🇷 Croatia\nKickoff: Thursday, July 2, 2026 at 4:00 PM PT\nVenue: 
+ BMO Field, Toronto, Canada\nWatch (English): FOX or FS1 - streaming on F
+ OX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streami
+ ng on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1898,18 +1930,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-85@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260703T030000Z
 DTEND:20260703T054500Z
 SUMMARY:Round of 32: 🇨🇭 Switzerland vs 🇩🇿 Algeria
 LOCATION:BC Place\, Vancouver\, Canada
-DESCRIPTION:Stage: Round of 32 (Match 85)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Thursday, July 2, 2026 at 8:00 PM PT\nVenue: BC Place, Vancouver, C
- anada\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sports A
- pp\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nSirius
- XM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 85)\nResult: 🇨🇭 Switzerland 2
+ -0 🇩🇿 Algeria\nKickoff: Thursday, July 2, 2026 at 8:00 PM PT\nVenu
+ e: BC Place, Vancouver, Canada\nWatch (English): FOX or FS1 - streaming 
+ on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - str
+ eaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1921,18 +1952,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-88@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260703T180000Z
 DTEND:20260703T204500Z
 SUMMARY:Round of 32: 🇦🇺 Australia vs 🇪🇬 Egypt
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
-DESCRIPTION:Stage: Round of 32 (Match 88)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Friday, July 3, 2026 at 11:00 AM PT\nVenue: AT&T Stadium, Arlington
- , TX, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Spor
- ts App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nSi
- riusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 88)\nResult: 🇦🇺 Australia 1-1
+  (Egypt won 4-2 on penalties) 🇪🇬 Egypt\nKickoff: Friday, July 3, 2
+ 026 at 11:00 AM PT\nVenue: AT&T Stadium, Arlington, TX, USA\nWatch (Engl
+ ish): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish
+ ): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanis
+ h radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1944,18 +1975,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-86@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260703T220000Z
 DTEND:20260704T004500Z
 SUMMARY:Round of 32: 🇦🇷 Argentina vs 🇨🇻 Cape Verde
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
-DESCRIPTION:Stage: Round of 32 (Match 86)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Friday, July 3, 2026 at 3:00 PM PT\nVenue: Hard Rock Stadium, Miami
-  Gardens, FL, USA\nWatch (English): FOX or FS1 - streaming on FOX One & 
- FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming on Pea
- cock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 86)\nResult: 🇦🇷 Argentina 3-2
+  🇨🇻 Cape Verde\nKickoff: Friday, July 3, 2026 at 3:00 PM PT\nVenue
+ : Hard Rock Stadium, Miami Gardens, FL, USA\nWatch (English): FOX or FS1
+  - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / U
+ niverso - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol 
+ de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1967,18 +1998,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-87@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260704T013000Z
 DTEND:20260704T041500Z
 SUMMARY:Round of 32: 🇨🇴 Colombia vs 🇬🇭 Ghana
 LOCATION:Arrowhead Stadium\, Kansas City\, MO\, USA
-DESCRIPTION:Stage: Round of 32 (Match 87)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Friday, July 3, 2026 at 6:30 PM PT\nVenue: Arrowhead Stadium, Kansa
- s City, MO, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FO
- X Sports App\nWatch (Spanish): Telemundo / Universo - streaming on Peaco
- ck\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 32 (Match 87)\nResult: 🇨🇴 Colombia 1-0 
+ 🇬🇭 Ghana\nKickoff: Friday, July 3, 2026 at 6:30 PM PT\nVenue: Arro
+ whead Stadium, Kansas City, MO, USA\nWatch (English): FOX or FS1 - strea
+ ming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo 
+ - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Prime
+ ra
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -1990,18 +2021,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-90@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260704T170000Z
 DTEND:20260704T194500Z
 SUMMARY:Round of 16: 🇨🇦 Canada vs 🇲🇦 Morocco
 LOCATION:NRG Stadium\, Houston\, TX\, USA
-DESCRIPTION:Stage: Round of 16 (Match 90)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Saturday, July 4, 2026 at 10:00 AM PT\nVenue: NRG Stadium, Houston,
-  TX, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sport
- s App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nSir
- iusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 16 (Match 90)\nResult: 🇨🇦 Canada 0-3 
+ 🇲🇦 Morocco\nKickoff: Saturday, July 4, 2026 at 10:00 AM PT\nVenue:
+  NRG Stadium, Houston, TX, USA\nWatch (English): FOX or FS1 - streaming 
+ on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - str
+ eaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -2013,331 +2043,346 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-89@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260704T210000Z
 DTEND:20260704T234500Z
-SUMMARY:Round of 16: 🇵🇾 Paraguay vs W77
+SUMMARY:Round of 16: 🇵🇾 Paraguay vs 🇫🇷 France
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA\, USA
-DESCRIPTION:Stage: Round of 16 (Match 89)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Saturday, July 4, 2026 at 2:00 PM PT\nVenue: Lincoln Financial Fiel
- d, Philadelphia, PA, USA\nWatch (English): FOX or FS1 - streaming on FOX
-  One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming
-  on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 16 (Match 89)\nResult: 🇵🇾 Paraguay 0-1 
+ 🇫🇷 France\nKickoff: Saturday, July 4, 2026 at 2:00 PM PT\nVenue: L
+ incoln Financial Field, Philadelphia, PA, USA\nWatch (English): FOX or F
+ S1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo /
+  Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbo
+ l de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Round of 16: 🇵🇾 Paraguay vs W77 starts in 15 minutes
+DESCRIPTION:Round of 16: 🇵🇾 Paraguay vs 🇫🇷 France starts in 1
+ 5 minutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-91@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260705T200000Z
 DTEND:20260705T224500Z
-SUMMARY:Round of 16: 🇧🇷 Brazil vs W78
+SUMMARY:Round of 16: 🇧🇷 Brazil vs 🇳🇴 Norway
 LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
-DESCRIPTION:Stage: Round of 16 (Match 91)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Sunday, July 5, 2026 at 1:00 PM PT\nVenue: MetLife Stadium, East Ru
- therford, NJ, USA\nWatch (English): FOX or FS1 - streaming on FOX One & 
- FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming on Pea
- cock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 16 (Match 91)\nResult: 🇧🇷 Brazil 1-2 
+ 🇳🇴 Norway\nKickoff: Sunday, July 5, 2026 at 1:00 PM PT\nVenue: Met
+ Life Stadium, East Rutherford, NJ, USA\nWatch (English): FOX or FS1 - st
+ reaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Univer
+ so - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Pr
+ imera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Round of 16: 🇧🇷 Brazil vs W78 starts in 15 minutes
+DESCRIPTION:Round of 16: 🇧🇷 Brazil vs 🇳🇴 Norway starts in 15 
+ minutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-92@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260706T000000Z
 DTEND:20260706T024500Z
-SUMMARY:Round of 16: W79 vs W80
+SUMMARY:Round of 16: 🇲🇽 Mexico vs 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Engl
+ and
 LOCATION:Estadio Azteca\, Mexico City\, Mexico
-DESCRIPTION:Stage: Round of 16 (Match 92)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Sunday, July 5, 2026 at 5:00 PM PT\nVenue: Estadio Azteca, Mexico C
- ity, Mexico\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sp
- orts App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\n
- SiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 16 (Match 92)\nResult: 🇲🇽 Mexico 2-3 
+ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England\nKickoff: Sunday, July 5, 2026 at 5
+ :00 PM PT\nVenue: Estadio Azteca, Mexico City, Mexico\nWatch (English): 
+ FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Tel
+ emundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radi
+ o: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Round of 16: W79 vs W80 starts in 15 minutes
+DESCRIPTION:Round of 16: 🇲🇽 Mexico vs 🏴󠁧󠁢󠁥󠁮󠁧󠁿 
+ England starts in 15 minutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-93@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260706T190000Z
 DTEND:20260706T214500Z
-SUMMARY:Round of 16: W83 vs W84
+SUMMARY:Round of 16: 🇵🇹 Portugal vs 🇪🇸 Spain
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
-DESCRIPTION:Stage: Round of 16 (Match 93)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Monday, July 6, 2026 at 12:00 PM PT\nVenue: AT&T Stadium, Arlington
- , TX, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Spor
- ts App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nSi
- riusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 16 (Match 93)\nResult: 🇵🇹 Portugal 0-1 
+ 🇪🇸 Spain\nKickoff: Monday, July 6, 2026 at 12:00 PM PT\nVenue: AT&
+ T Stadium, Arlington, TX, USA\nWatch (English): FOX or FS1 - streaming o
+ n FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - stre
+ aming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Round of 16: W83 vs W84 starts in 15 minutes
+DESCRIPTION:Round of 16: 🇵🇹 Portugal vs 🇪🇸 Spain starts in 15
+  minutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-94@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260707T000000Z
 DTEND:20260707T024500Z
-SUMMARY:Round of 16: W81 vs W82
+SUMMARY:Round of 16: 🇺🇸 USA vs 🇧🇪 Belgium
 LOCATION:Lumen Field\, Seattle\, WA\, USA
-DESCRIPTION:Stage: Round of 16 (Match 94)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Monday, July 6, 2026 at 5:00 PM PT\nVenue: Lumen Field, Seattle, WA
- , USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sports A
- pp\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nSirius
- XM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 16 (Match 94)\nResult: 🇺🇸 USA 1-4 🇧
+ 🇪 Belgium\nKickoff: Monday, July 6, 2026 at 5:00 PM PT\nVenue: Lumen 
+ Field, Seattle, WA, USA\nWatch (English): FOX or FS1 - streaming on FOX 
+ One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming 
+ on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Round of 16: W81 vs W82 starts in 15 minutes
+DESCRIPTION:Round of 16: 🇺🇸 USA vs 🇧🇪 Belgium starts in 15 mi
+ nutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-95@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260707T160000Z
 DTEND:20260707T184500Z
-SUMMARY:Round of 16: W86 vs W88
+SUMMARY:Round of 16: 🇦🇷 Argentina vs 🇪🇬 Egypt
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-DESCRIPTION:Stage: Round of 16 (Match 95)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Tuesday, July 7, 2026 at 9:00 AM PT\nVenue: Mercedes-Benz Stadium, 
- Atlanta, GA, USA\nWatch (English): FOX or FS1 - streaming on FOX One & F
- OX Sports App\nWatch (Spanish): Telemundo / Universo - streaming on Peac
- ock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 16 (Match 95)\nResult: 🇦🇷 Argentina 3-2
+  🇪🇬 Egypt\nKickoff: Tuesday, July 7, 2026 at 9:00 AM PT\nVenue: Me
+ rcedes-Benz Stadium, Atlanta, GA, USA\nWatch (English): FOX or FS1 - str
+ eaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Univers
+ o - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Pri
+ mera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Round of 16: W86 vs W88 starts in 15 minutes
+DESCRIPTION:Round of 16: 🇦🇷 Argentina vs 🇪🇬 Egypt starts in 1
+ 5 minutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-96@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260707T200000Z
 DTEND:20260707T224500Z
-SUMMARY:Round of 16: W85 vs W87
+SUMMARY:Round of 16: 🇨🇭 Switzerland vs 🇨🇴 Colombia
 LOCATION:BC Place\, Vancouver\, Canada
-DESCRIPTION:Stage: Round of 16 (Match 96)\nTeams TBD - placeholders will 
- be updated once the bracket is set (re-import the refreshed file).\nKick
- off: Tuesday, July 7, 2026 at 1:00 PM PT\nVenue: BC Place, Vancouver, Ca
- nada\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sports Ap
- p\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusX
- M: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Round of 16 (Match 96)\nResult: 🇨🇭 Switzerland 0
+ -0 (Switzerland won 4-3 on penalties) 🇨🇴 Colombia\nKickoff: Tuesda
+ y, July 7, 2026 at 1:00 PM PT\nVenue: BC Place, Vancouver, Canada\nWatch
+  (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (S
+ panish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\n
+ Spanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Round of 16: W85 vs W87 starts in 15 minutes
+DESCRIPTION:Round of 16: 🇨🇭 Switzerland vs 🇨🇴 Colombia starts
+  in 15 minutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-97@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260709T200000Z
 DTEND:20260709T224500Z
-SUMMARY:Quarterfinal: W89 vs W90
+SUMMARY:Quarterfinal: 🇫🇷 France vs 🇲🇦 Morocco
 LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
-DESCRIPTION:Stage: Quarterfinal (Match 97)\nTeams TBD - placeholders will
-  be updated once the bracket is set (re-import the refreshed file).\nKic
- koff: Thursday, July 9, 2026 at 1:00 PM PT\nVenue: Gillette Stadium, Fox
- borough, MA, USA\nWatch (English): FOX or FS1 - streaming on FOX One & F
- OX Sports App\nWatch (Spanish): Telemundo / Universo - streaming on Peac
- ock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Quarterfinal (Match 97)\nResult: 🇫🇷 France 2-0 
+ 🇲🇦 Morocco\nKickoff: Thursday, July 9, 2026 at 1:00 PM PT\nVenue: 
+ Gillette Stadium, Foxborough, MA, USA\nWatch (English): FOX or FS1 - str
+ eaming on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Univers
+ o - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Pri
+ mera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Quarterfinal: W89 vs W90 starts in 15 minutes
+DESCRIPTION:Quarterfinal: 🇫🇷 France vs 🇲🇦 Morocco starts in 1
+ 5 minutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-98@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260710T190000Z
 DTEND:20260710T214500Z
-SUMMARY:Quarterfinal: W93 vs W94
+SUMMARY:Quarterfinal: 🇪🇸 Spain vs 🇧🇪 Belgium
 LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
-DESCRIPTION:Stage: Quarterfinal (Match 98)\nTeams TBD - placeholders will
-  be updated once the bracket is set (re-import the refreshed file).\nKic
- koff: Friday, July 10, 2026 at 12:00 PM PT\nVenue: SoFi Stadium, Inglewo
- od, CA, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sp
- orts App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\n
- SiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Quarterfinal (Match 98)\nResult: 🇪🇸 Spain 2-1 
+ 🇧🇪 Belgium\nKickoff: Friday, July 10, 2026 at 12:00 PM PT\nVenue: 
+ SoFi Stadium, Inglewood, CA, USA\nWatch (English): FOX or FS1 - streamin
+ g on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - s
+ treaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Quarterfinal: W93 vs W94 starts in 15 minutes
+DESCRIPTION:Quarterfinal: 🇪🇸 Spain vs 🇧🇪 Belgium starts in 15
+  minutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-99@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260711T210000Z
 DTEND:20260711T234500Z
-SUMMARY:Quarterfinal: W91 vs W92
+SUMMARY:Quarterfinal: 🇳🇴 Norway vs 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Eng
+ land
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
-DESCRIPTION:Stage: Quarterfinal (Match 99)\nTeams TBD - placeholders will
-  be updated once the bracket is set (re-import the refreshed file).\nKic
- koff: Saturday, July 11, 2026 at 2:00 PM PT\nVenue: Hard Rock Stadium, M
- iami Gardens, FL, USA\nWatch (English): FOX or FS1 - streaming on FOX On
- e & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming on
-  Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Quarterfinal (Match 99)\nResult: 🇳🇴 Norway 1-2 (
+ after extra time) 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England\nKickoff: Saturda
+ y, July 11, 2026 at 2:00 PM PT\nVenue: Hard Rock Stadium, Miami Gardens,
+  FL, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Sport
+ s App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nSir
+ iusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Quarterfinal: W91 vs W92 starts in 15 minutes
+DESCRIPTION:Quarterfinal: 🇳🇴 Norway vs 🏴󠁧󠁢󠁥󠁮󠁧󠁿
+  England starts in 15 minutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-100@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260712T010000Z
 DTEND:20260712T034500Z
-SUMMARY:Quarterfinal: W95 vs W96
+SUMMARY:Quarterfinal: 🇦🇷 Argentina vs 🇨🇭 Switzerland
 LOCATION:Arrowhead Stadium\, Kansas City\, MO\, USA
-DESCRIPTION:Stage: Quarterfinal (Match 100)\nTeams TBD - placeholders wil
- l be updated once the bracket is set (re-import the refreshed file).\nKi
- ckoff: Saturday, July 11, 2026 at 6:00 PM PT\nVenue: Arrowhead Stadium, 
- Kansas City, MO, USA\nWatch (English): FOX or FS1 - streaming on FOX One
-  & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming on 
- Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Quarterfinal (Match 100)\nResult: 🇦🇷 Argentina 3
+ -1 (after extra time) 🇨🇭 Switzerland\nKickoff: Saturday, July 11, 
+ 2026 at 6:00 PM PT\nVenue: Arrowhead Stadium, Kansas City, MO, USA\nWatc
+ h (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (
+ Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\
+ nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Quarterfinal: W95 vs W96 starts in 15 minutes
+DESCRIPTION:Quarterfinal: 🇦🇷 Argentina vs 🇨🇭 Switzerland star
+ ts in 15 minutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-101@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260714T190000Z
 DTEND:20260714T214500Z
-SUMMARY:Semifinal: W97 vs W98
+SUMMARY:Semifinal: 🇫🇷 France vs 🇪🇸 Spain
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
-DESCRIPTION:Stage: Semifinal (Match 101)\nTeams TBD - placeholders will b
- e updated once the bracket is set (re-import the refreshed file).\nKicko
- ff: Tuesday, July 14, 2026 at 12:00 PM PT\nVenue: AT&T Stadium, Arlingto
- n, TX, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX Spo
- rts App\nWatch (Spanish): Telemundo / Universo - streaming on Peacock\nS
- iriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Semifinal (Match 101)\nResult: 🇫🇷 France 0-2 
+ 🇪🇸 Spain\nKickoff: Tuesday, July 14, 2026 at 12:00 PM PT\nVenue: A
+ T&T Stadium, Arlington, TX, USA\nWatch (English): FOX or FS1 - streaming
+  on FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - st
+ reaming on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Semifinal: W97 vs W98 starts in 15 minutes
+DESCRIPTION:Semifinal: 🇫🇷 France vs 🇪🇸 Spain starts in 15 min
+ utes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-102@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260715T190000Z
 DTEND:20260715T214500Z
-SUMMARY:Semifinal: W99 vs W100
+SUMMARY:Semifinal: 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs 🇦🇷 Argen
+ tina
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-DESCRIPTION:Stage: Semifinal (Match 102)\nTeams TBD - placeholders will b
- e updated once the bracket is set (re-import the refreshed file).\nKicko
- ff: Wednesday, July 15, 2026 at 12:00 PM PT\nVenue: Mercedes-Benz Stadiu
- m, Atlanta, GA, USA\nWatch (English): FOX or FS1 - streaming on FOX One 
- & FOX Sports App\nWatch (Spanish): Telemundo / Universo - streaming on P
- eacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Semifinal (Match 102)\nResult: 🏴󠁧󠁢󠁥󠁮
+ 󠁧󠁿 England 1-2 🇦🇷 Argentina\nKickoff: Wednesday, July 15, 20
+ 26 at 12:00 PM PT\nVenue: Mercedes-Benz Stadium, Atlanta, GA, USA\nWatch
+  (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (S
+ panish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\n
+ Spanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Semifinal: W99 vs W100 starts in 15 minutes
+DESCRIPTION:Semifinal: 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs 🇦🇷 A
+ rgentina starts in 15 minutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-103@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260718T210000Z
 DTEND:20260718T234500Z
-SUMMARY:Third Place Match: L101 vs L102
+SUMMARY:Third Place Match: 🇫🇷 France vs 🏴󠁧󠁢󠁥󠁮󠁧
+ 󠁿 England
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
-DESCRIPTION:Stage: Third Place Match (Match 103)\nTeams TBD - placeholder
- s will be updated once the bracket is set (re-import the refreshed file)
- .\nKickoff: Saturday, July 18, 2026 at 2:00 PM PT\nVenue: Hard Rock Stad
- ium, Miami Gardens, FL, USA\nWatch (English): FOX or FS1 - streaming on 
- FOX One & FOX Sports App\nWatch (Spanish): Telemundo / Universo - stream
- ing on Peacock\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Third Place Match (Match 103)\nResult: 🇫🇷 France
+  4-6 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England\nKickoff: Saturday, July 18, 2
+ 026 at 2:00 PM PT\nVenue: Hard Rock Stadium, Miami Gardens, FL, USA\nWat
+ ch (English): FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch 
+ (Spanish): Telemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83
+ \nSpanish radio: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Third Place Match: L101 vs L102 starts in 15 minutes
+DESCRIPTION:Third Place Match: 🇫🇷 France vs 🏴󠁧󠁢󠁥󠁮
+ 󠁧󠁿 England starts in 15 minutes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wc2026-match-104@claude.ai
-SEQUENCE:2
-DTSTAMP:20260630T183406Z
+SEQUENCE:3
+DTSTAMP:20260720T221653Z
 DTSTART:20260719T190000Z
 DTEND:20260719T214500Z
-SUMMARY:Final: W101 vs W102
+SUMMARY:Final: 🇪🇸 Spain vs 🇦🇷 Argentina
 LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
-DESCRIPTION:Stage: Final (Match 104)\nTeams TBD - placeholders will be up
- dated once the bracket is set (re-import the refreshed file).\nKickoff: 
- Sunday, July 19, 2026 at 12:00 PM PT\nVenue: MetLife Stadium, East Ruthe
- rford, NJ, USA\nWatch (English): FOX or FS1 - streaming on FOX One & FOX
-  Sports App\nWatch (Spanish): Telemundo / Universo - streaming on Peacoc
- k\nSiriusXM: Ch. 83\nSpanish radio: Futbol de Primera
+DESCRIPTION:Stage: Final (Match 104)\nResult: 🇪🇸 Spain 1-0 (after e
+ xtra time) 🇦🇷 Argentina\nKickoff: Sunday, July 19, 2026 at 12:00 P
+ M PT\nVenue: MetLife Stadium, East Rutherford, NJ, USA\nWatch (English):
+  FOX or FS1 - streaming on FOX One & FOX Sports App\nWatch (Spanish): Te
+ lemundo / Universo - streaming on Peacock\nSiriusXM: Ch. 83\nSpanish rad
+ io: Futbol de Primera
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Final: W101 vs W102 starts in 15 minutes
+DESCRIPTION:Final: 🇪🇸 Spain vs 🇦🇷 Argentina starts in 15 minu
+ tes
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
